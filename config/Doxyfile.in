@@ -1,0 +1,7 @@
+OUTPUT_DIRECTORY = ./
+INPUT = ../
+PROJECT_NAME = "Filesystem"
+PROJECT_BRIEF = "(Somewhat) POSIX-Compliant FAT-Based Filesytem"
+EXTRACT_ALL = YES
+OPTIMIZE_OUTPUT_FOR_C = YES
+FILE_PATTERNS = *.c *.h
